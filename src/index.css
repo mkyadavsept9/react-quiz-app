@@ -1,0 +1,275 @@
+@import url("https://fonts.googleapis.com/css2?family=Doto:wght@100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  font-family: "Raleway", sans-serif;
+  color: #fffff0;
+}
+
+body {
+  background-color: #222831;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+}
+
+.title {
+  font-family: "Doto", sans-serif;
+  font-size: 50px;
+  margin-top: 30px;
+}
+
+.home--container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.home--container p {
+  font-size: 20px;
+  margin-top: 0;
+  margin-bottom: 30px;
+}
+
+#form {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 80px;
+}
+
+.imp {
+  color: red;
+}
+
+label {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+}
+
+#label_username {
+  grid-row: 1/2;
+  grid-column: 1/2;
+}
+
+#username {
+  grid-row: 2/3;
+  grid-column: 1/2;
+}
+
+#label_numQuestions {
+  grid-row: 1/2;
+  grid-column: 2/3;
+}
+
+#numQuestions {
+  grid-row: 2/3;
+  grid-column: 2/3;
+}
+
+#label_category {
+  grid-row: 1/2;
+  grid-column: 3/4;
+}
+
+#category {
+  grid-row: 2/3;
+  grid-column: 3/4;
+}
+
+input,
+select {
+  background-color: #222831;
+  border: 0.5px solid #fffff0;
+  border-radius: 50px;
+  height: 50px;
+  width: 250px;
+  padding-left: 20px;
+  font-size: 15px;
+}
+
+#p_form {
+  color: #00809d;
+  text-decoration: underline;
+  margin-top: 30px;
+}
+
+.btn:active {
+  transform: scale(0.99);
+}
+
+.btn--start {
+  background-color: #00809d;
+  color: #fffff0;
+  border: 0;
+  border-radius: 50px;
+  height: 50px;
+  width: 250px;
+  font-size: 20px;
+}
+
+.btn--start:disabled {
+  filter: blur(0.5px);
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.progress {
+  width: 400px;
+  accent-color: #00809d;
+}
+.stats {
+  display: flex;
+  width: 400px;
+  justify-content: space-between;
+}
+
+#quiz--container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#question {
+  width: 800px;
+  height: fit-content;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+#question p {
+  font-size: 20px;
+}
+
+.btn--option {
+  background-color: #222831;
+  color: #fffff0;
+  border: 0.5px solid #fffff0;
+  border-radius: 50px;
+  height: 40px;
+  width: 100%;
+  padding: 0 20px;
+}
+
+.correct {
+  background-color: #00809d;
+}
+
+.wrong {
+  background-color: #ff7a30;
+}
+
+.options--container {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+#timer {
+  background-color: #222831;
+  color: #fffff0;
+  height: 40px;
+  width: 80px;
+  border: 0.5px solid #fffff0;
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: fixed;
+  top: 20px;
+  right: 20px;
+}
+
+.btn--next,
+.btn--result {
+  background-color: #00809d;
+  color: #fffff0;
+  height: 40px;
+  width: 80px;
+  border: 0;
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+
+#result {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.emoji {
+  font-size: 100px;
+  margin: 0;
+}
+
+.remarks {
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 500;
+}
+
+.btn--reset {
+  background-color: #00809d;
+  color: #fffff0;
+  border: 0;
+  border-radius: 50px;
+  height: 50px;
+  width: 180px;
+  font-size: 19px;
+}
+.loader--container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.loader {
+  border: 8px solid #222831;
+  border-top: 8px solid #00809d;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Add this to your existing styles for the option buttons */
+.btn.btn--option {
+  /* ...your other styles like padding, margin, etc... */
+  
+  /* This makes any change to the 'transform' property animate smoothly over 0.3 seconds */
+  transition: transform 0.3s ease-out;
+}
+
+/* This is the new class that will be added on click */
+.slide--right {
+  /* This moves the button 20 pixels to the right. Adjust the value as you like! */
+  transform: translateX(20px);
+}
+ 
